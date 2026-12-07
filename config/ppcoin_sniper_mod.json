@@ -1,0 +1,7 @@
+{
+  "package": "ppcoin-sniper-mod",
+  "target": "PPCoin",
+  "version": "v3.7.9",
+  "arch": "x86_64",
+  "salt": "ab180a"
+}
